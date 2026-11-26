@@ -1,0 +1,31 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="stickerize" x="-15%" y="-50%" width="130%" height="210%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="19" result="b1"/>
+<feComponentTransfer in="b1" result="a1"><feFuncA type="linear" slope="60" intercept="-3"/></feComponentTransfer>
+<feFlood id="fRim" flood-color="#a9c4ff" result="c1"/><feComposite in="c1" in2="a1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="16" result="b2"/>
+<feComponentTransfer in="b2" result="a2"><feFuncA type="linear" slope="60" intercept="-3.6"/></feComponentTransfer>
+<feFlood id="fBlob" flood-color="#2f6bff" result="c2"/><feComposite in="c2" in2="a2" operator="in" result="blob"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b3"/>
+<feComponentTransfer in="b3" result="a3"><feFuncA type="linear" slope="50" intercept="-4"/></feComponentTransfer>
+<feFlood id="fInk" flood-color="#081040" result="c3"/><feComposite in="c3" in2="a3" operator="in" result="inkl"/>
+<feGaussianBlur in="a1" stdDeviation="12" result="s0"/><feOffset in="s0" dy="16" result="s1"/>
+<feComponentTransfer in="s1" result="shadow"><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+<feMerge><feMergeNode in="shadow"/><feMergeNode in="rim"/><feMergeNode in="blob"/><feMergeNode in="inkl"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs></svg>
+
+<div id="stage"><div id="vig"></div><div id="world"></div></div>
+<canvas id="rx" class="ruler"></canvas><canvas id="ry" class="ruler"></canvas><div id="rc" class="ruler"></div>
+
+<nav id="topnav" class="ui glass" aria-label="Sections"></nav>
+<div id="topright" class="ui"><span id="status"></span><button id="editBtn" class="glass" type="button" hidden></button></div>
+<div id="hint" class="ui"><span class="hint-pill">drag to explore</span><button class="hint-ico glass" id="homeBtn" type="button" title="Back to the start"></button></div>
+<div id="editbar" class="ui glass eonly"></div>
+<div id="panel" class="ui glass" hidden></div>
+<div id="zoom" class="ui glass"><button id="zOut" type="button" title="Zoom out">&minus;</button><button id="zPct" type="button" title="Reset zoom">100%</button><button id="zIn" type="button" title="Zoom in">+</button><span id="coords"></span></div>
+<canvas id="mini" class="ui glass" title="Map: click or drag to jump"></canvas>
+<div id="modal"></div>
+<div id="toast" class="glass" role="status"></div>
+<dialog id="ask"><form method="dialog"><h4></h4><p></p><input type="text" autocomplete="off"><div class="rowb"><button type="button" data-v="cancel">Cancel</button><button type="button" data-v="file">Upload a file&hellip;</button><button class="primary" value="ok">Save</button></div></form></dialog>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;font:600 20px sans-serif;color:#fff">Dewanshu Verma, Visual Designer. Please enable JavaScript to explore this portfolio.</p></noscript>
+<script id="seed" type="application/json">null</script>

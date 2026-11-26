@@ -1,0 +1,5 @@
+[hidden]{display:none!important}
+.btn .ed{min-width:2em}
+.pill .ed{display:inline-block;min-width:2em}
+.hint-pill{white-space:nowrap}
+@media (max-width:820px){#zoom{display:none}#topright{top:auto;bottom:22px;right:12px}#editBtn{font-size:0;gap:0;padding:11px}#hint{left:16px;translate:0 0}#editbar{bottom:74px}#panel{bottom:132px}}
